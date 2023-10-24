@@ -54,3 +54,14 @@ AllowWitherDamage | Allows withers to deal damage in the claim.
 <!--EndFragment-->
 </body>
 </html>
+<html>
+<body>
+<!--StartFragment-->
+
+ChangeBiome | You can now change the biome in claims. You can also give players permission to set flags, and they can change the biomes in their own claims. When you are using the command to set a biome, it will give you a scrollable list of available biomes. Make sure to type them in exactly.
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
