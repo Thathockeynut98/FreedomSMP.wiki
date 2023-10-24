@@ -152,5 +152,3 @@ ProtectNamedMobs | This will protect mobs that have a name (ie: using a name tag
 </body>
 </html>
 
-A player is bothering me in my claim, what can i do? 
-You can do /kfc (playername) to kick a player from the claim, or you can do /bfc (playername) to ban the player from your claim.
