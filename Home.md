@@ -1,1 +1,1 @@
-                 ![](https://www.canva.com/design/DAFyNJrj9OI/58IVkiWOie3qV787sQ8BMg/view?utm_content=DAFyNJrj9OI&utm_campaign=share_your_design&utm_medium=link&utm_source=shareyourdesignpanel)
+![FreedomSMP](https://github.com/Thathockeynut98/FreedomSMP/assets/110945111/a7c0c169-7a2e-4b80-b8c2-1010b656eafb)
