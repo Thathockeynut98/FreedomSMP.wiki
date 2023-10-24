@@ -2,43 +2,7 @@
 <body>
 <!--StartFragment--><h1 id="user-content-armor-enchantments" style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--borderColor-muted, var(--color-border-muted)); color: rgb(201, 209, 217); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a class="heading-link" href="https://github.com/nulli0n/ExcellentEnchants-spigot/wiki/Enchantments#armor-enchantments" style="box-sizing: border-box; background-color: transparent; color: var(--fgColor-accent, var(--color-accent-fg)); text-decoration: none; text-underline-offset: 0.2rem;">Armor Enchantments<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></h1>
 
-Name | Description | Applies To | Conflicts With
--- | -- | -- | --
-Aquaman | Grants Water Breathing effect. | Helmet | -
-Bunny Hop | Grants Jump Boost effect. | Boots | -
-Cold Steel | Applies Mining Fatigue effect to the attacker. | Chestplate | -
-Darkness Cloak | Applies Darkness effect to the attacker. | Chestplate | -
-Elemental Protection | Reduces Poison, Magic, Wither, Lightning, Freeze damage. | All Armor | -
-Flame Walker | Similar to the vanilla Frost Walker enchantment, creates magma blocks when walking over lava, and causes the wearer to be immune to damage from magma blocks when stepped on. | Boots | Frost Walker
-Fire Shield | Like Thorns, but ignites the attacker. | Chestplate | -
-Ice Shield | Freezes and slows down the attacker. | Chestplate | -
-Hardened | Grants Damage Resistance effect on receiving damage. | Chestplate | -
-Night Vision | Grants Night Vision effect. | Helmet | -
-Regrowth | Restores certain amount hearts over the time regardless of the food and saturation levels. | Chestplate | -
-Saturation | Restores certain amount of food and saturation over the time. | Helmet | -
-Self-Destruction | Creates an explosion on death. | Chestplate | -
-Sonic | Grants Speed effect. | Boots | -
-Stopping Force | Reduces knockback when getting damage. | Leggings | -
 
-<!--EndFragment-->
-</body>
-</html>[Armor Enchantments](https://github.com/nulli0n/ExcellentEnchants-spigot/wiki/Enchantments#armor-enchantments)
-Name	Description	Applies To	Conflicts With
-Aquaman	Grants Water Breathing effect.	Helmet	-
-Bunny Hop	Grants Jump Boost effect.	Boots	-
-Cold Steel	Applies Mining Fatigue effect to the attacker.	Chestplate	-
-Darkness Cloak	Applies Darkness effect to the attacker.	Chestplate	-
-Elemental Protection	Reduces Poison, Magic, Wither, Lightning, Freeze damage.	All Armor	-
-Flame Walker	Similar to the vanilla Frost Walker enchantment, creates magma blocks when walking over lava, and causes the wearer to be immune to damage from magma blocks when stepped on.	Boots	Frost Walker
-Fire Shield	Like Thorns, but ignites the attacker.	Chestplate	-
-Ice Shield	Freezes and slows down the attacker.	Chestplate	-
-Hardened	Grants Damage Resistance effect on receiving damage.	Chestplate	-
-Night Vision	Grants Night Vision effect.	Helmet	-
-Regrowth	Restores certain amount hearts over the time regardless of the food and saturation levels.	Chestplate	-
-Saturation	Restores certain amount of food and saturation over the time.	Helmet	-
-Self-Destruction	Creates an explosion on death.	Chestplate	-
-Sonic	Grants Speed effect.	Boots	-
-Stopping Force	Reduces knockback when getting damage.	Leggings	-
 [Bow Enchantments](https://github.com/nulli0n/ExcellentEnchants-spigot/wiki/Enchantments#bow-enchantments)
 Name	Description	Applies To	Conflicts With
 Bomber	Chance to launch TNT instead of an Arrow.	Bows, Crossbows	Power, Punch, Flame, Flare, Ender Bow, Ghast, (Arrow Effect Enchants)
