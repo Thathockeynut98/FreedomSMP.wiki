@@ -65,3 +65,89 @@ ChangeBiome | You can now change the biome in claims. You can also give players 
 <!--EndFragment-->
 </body>
 </html>
+<html>
+<body>
+<!--StartFragment-->
+
+EnterMessage | Sends a message to the player when they enter this area (Variables: %owner% = Owner of claim in flag, %name% = player in event).
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+
+ExitMessage | Sends a message to the player when they leave this area (Variables: %owner% = Owner of claim in flag, %name% = player in event).
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+
+HealthRegen | Health is regenerated when the player is in this area.
+-- | --
+InfiniteArrows | Arrows shot into this area will be given back to the player after it makes contact.
+KeepInventory | A player will keep their inventory if they die in this area.
+KeepLevel | Prevents players' xp from dropping when they die in this area.
+KeepLoaded | Will keep the claim loaded.
+
+<!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+
+NoBlockGravity | Prevents blocks like sand and gravel from falling.
+-- | --
+NoChorusFruit | Prevents players from teleporting when they eat chorus fruit in this area.
+
+<!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+
+NoExpiration | Disables claim expiration.
+-- | --
+NoExplosionDamage | Disables damage caused by explosions (ie: creepers & tnt).
+NoFallDamage | Prevents players from taking fall damage in this area.
+NoFireDamage | Prevent fire from damaging blocks in this area.Requires FireDamage in the GP config to be enabled!
+NoFireSpread | Prevent fire from spreading in this area. Requires FireSpread in the GP config to be enabled!
+
+<!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+
+NoFluidFlow | Prevents fluid from flowing in this area.
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment-->
+
+OwnerFly | Allows an owner of a claim to fly within their own claim
+-- | --
+OwnerMemberFly | Allows owners of the claim and members with access trust or higher to fly within the claim
+PlayerTime | You can set the time in a claim for a player. When the player enters, their time will be set to one of the 4 options. When they leave the claim, it will reset to match world time. Usage: /setclaimflag playertime <day/noon/night/midnight>
+PlayerWeather | You can set the weather a player will see when they enter a claim. This is client-side and will not affect the rest of the world. /setclaimflag playerweather <sun/rain>. Thunderstorms are not supported.
+ProtectNamedMobs | This will protect mobs that have a name (ie: using a name tag or via commands). Players with container trust will still be able to harm/kill said mob, but visitors to your claim will not be able to harm them.
+
+<!--EndFragment-->
+</body>
+</html>
