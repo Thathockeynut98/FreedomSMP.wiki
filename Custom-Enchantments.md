@@ -132,11 +132,3 @@ Curse of Fragility | Prevents item from being grindstoned or anviled. | All Item
 
 <!--EndFragment-->
 </body>
-</html>[Universal Enchantments](https://github.com/nulli0n/ExcellentEnchants-spigot/wiki/Enchantments#universal-enchantments)
-Name	Description	Applies To	Conflicts With
-Restore	When an item breaks it loses the enchant and the item is brought back to certain durability.	All Items	-
-Soulbound	Prevents item from being dropped upon death.	All Items	Curse of Vanishing
-Curse of Breaking	Chance to take extra item durability points.	All Items	Unbreaking
-Curse of Mediocrity	Chance to disenchant dropped items from blocks and mobs / players.	Tools, Weapons	-
-Curse of Misfortune	Chance to have no drop/loot from mobs/blocks.	Tools, Weapons	Fortune, Looting
-Curse of Fragility	Prevents item from being grindstoned or anviled.	All Items	-
