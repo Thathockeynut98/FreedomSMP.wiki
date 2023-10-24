@@ -74,3 +74,19 @@ Usage | /brush forest <shape> [radius] [density] <type>
 </div></aside><span id="command-/brush-biome" style="color: rgb(34, 34, 34); font-family: Roboto, &quot;Lucida Grande&quot;, Arial, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></span><aside class="topic command-topic" style="clear: left; border: 1px solid rgb(204, 204, 204); padding: 7px; margin: 10px 0px; background-color: rgb(238, 238, 238); color: rgb(34, 34, 34); font-family: Roboto, &quot;Lucida Grande&quot;, Arial, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p class="topic-title" style="font-size: 1.1em; font-weight: bold; margin-top: 10px; hyphens: auto; text-align: left; line-height: 21.56px;"><code class="docutils literal notranslate" style="background-color: rgb(236, 240, 243); padding: 0px 1px; font-size: 14.861px; font-family: monospace, sans-serif; border-radius: 3px;"><span class="pre" style="hyphens: none; white-space: nowrap;">/brush</span><span> </span><span class="pre" style="hyphens: none; white-space: nowrap;">biome</span></code></p></aside><!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+Description | Biome brush, sets biomes in the area
+-- | --
+Permissions | worldedit.brush.biome
+Usage | /brush biome <shape> [radius] <biomeType>
+<shape> | The shape of the region
+[radius] | The size of the brush
+<biomeType> | The biome type
+
+<!--EndFragment-->
+</body>
+</html>
