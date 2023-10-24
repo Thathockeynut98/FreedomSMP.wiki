@@ -82,11 +82,3 @@ Curse of Drowned | Chance to fish up a Drowned Zombie. | Fishing Rod | -
 
 <!--EndFragment-->
 </body>
-</html>[Fishing Enchantments](https://github.com/nulli0n/ExcellentEnchants-spigot/wiki/Enchantments#fishing-enchantments)
-Name	Description	Applies To	Conflicts With
-Auto Reel	Automatically reels in a hook on bite.	Fishing Rod	-
-Double Catch	Increases amount of caught item by x2.	Fishing Rod	-
-Seasoned Angler	Increases amount of gained XP from fishing.	Fishing Rod	-
-Survivalist	Automatically cooks fish if what is caught is raw.	Fishing Rod	-
-River Master	Increases casting distance.	Fishing Rod	-
-Curse of Drowned	Chance to fish up a Drowned Zombie.	Fishing Rod	-
