@@ -1,2 +1,2 @@
 We have backpacks on the server that keep your stuff safe and secure when you die. 
-<img align="left" width="400" height="400" src="https://github.com/Thathockeynut98/FreedomSMP/assets/110945111/f2054946-9e8a-432a-b0e2-daed7629ac73">
+<img align="left" width="600" height="600" src="https://github.com/Thathockeynut98/FreedomSMP/assets/110945111/f2054946-9e8a-432a-b0e2-daed7629ac73">
