@@ -35,3 +35,5 @@
 * farm -> attacks automaticly every Monster within 15 blocks of the owner
 * raid -> like normal but the pet will not attack players and their minions (wolves, ocelot, pets)
 * duel -> pets will attack other pets with active duel behavior within a 5 block radius
+
+/petbeacon This opens the beacon window of your pet (if you have that skilltree active). You can also do /pbeacon.
