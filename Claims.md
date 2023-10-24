@@ -40,7 +40,7 @@ Here is an overview about grief prevention:
 * Players can't pick up what another player dropped on death without permission.
 * All types of pets are protected everywhere, even outside of land claims 
 
-Here are the claimflags that players have access to:
+Here are the claimflags that players have access to! You can use the claimflags by doing /setclaimflag (flag listed down below)
 
 <html>
 <body>
