@@ -22,6 +22,7 @@
 /petswitch This allows you to switch between pets. You can also do /pswitch 
 
 /petchooseskilltree This shows all available skilltrees and lets you select a skilltree for your pet. You can also do /pcst or /petcst
+        (You can change your skilltree at any time)
 
 /petinventory [playername] This opens the inventory of your pet (if you have that skilltree active). You can also do /pi or /peti 
 
