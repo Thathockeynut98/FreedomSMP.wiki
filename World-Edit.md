@@ -13,3 +13,33 @@ Usage | /biomelist [-p <page>]
 </div></aside><!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment--><p class="topic-title" style="font-size: 1.1em; font-weight: bold; margin-top: 10px; hyphens: auto; text-align: left; line-height: 21.56px; color: rgb(34, 34, 34); font-family: Roboto, &quot;Lucida Grande&quot;, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code class="docutils literal notranslate" style="background-color: rgb(236, 240, 243); padding: 0px 1px; font-size: 14.861px; font-family: monospace, sans-serif; border-radius: 3px;"><span class="pre" style="hyphens: none; white-space: nowrap;">/biomeinfo</span></code></p><div class="wy-table-responsive" style="margin-bottom: 0px; color: rgb(34, 34, 34); font-family: Roboto, &quot;Lucida Grande&quot;, Arial, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+
+Description | Get the biome of the targeted block.By default, uses all blocks in your selection.
+-- | --
+Permissions | worldedit.biome.info
+Usage | /biomeinfo [-pt]
+[-t] | Use the block you are looking at.
+[-p] | Use the block you are currently in.
+
+</div><!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
+<!--StartFragment--><p class="topic-title" style="font-size: 1.1em; font-weight: bold; margin-top: 10px; hyphens: auto; text-align: left; line-height: 21.56px; color: rgb(34, 34, 34); font-family: Roboto, &quot;Lucida Grande&quot;, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code class="docutils literal notranslate" style="background-color: rgb(236, 240, 243); padding: 0px 1px; font-size: 14.861px; font-family: monospace, sans-serif; border-radius: 3px;"><span class="pre" style="hyphens: none; white-space: nowrap;">//setbiome</span></code></p><div class="wy-table-responsive" style="margin-bottom: 0px; color: rgb(34, 34, 34); font-family: Roboto, &quot;Lucida Grande&quot;, Arial, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+
+Description | Sets the biome of your current block or region.By default, uses all the blocks in your selection
+-- | --
+Permissions | worldedit.biome.set
+Usage | //setbiome [-p] <target>
+<target> | Biome type.
+[-p] | Use your current position
+
+</div><!--EndFragment-->
+</body>
+</html>
