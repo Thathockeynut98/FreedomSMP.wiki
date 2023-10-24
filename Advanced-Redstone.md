@@ -42,5 +42,5 @@ TURN_ON: Will turn on the output when powered, won't turn off.
 TURN_OFF: Opposite to TURN_ON.
 INVERTED: Name says it all, it inverts signals.
 
-https://youtu.be/mI04H8j9F-8
+[Here is a tutoiral on how to use the plugin](https://youtu.be/mI04H8j9F-8), :)
 
