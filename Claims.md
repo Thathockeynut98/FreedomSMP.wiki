@@ -1,6 +1,6 @@
-On the server, we use Greif prevention to protect our claims. Here is an overview of Greif prevention:
+On the server, we use Greif prevention to protect our claims. 
 
-Here on Freedom, we use a plugin called Greif Prevention to keep our players' claims safe. 
+How do I claim an area? You can do /kit claim to get a golden shovel to claim your first area.
 
 Here is an overview about grief prevention: 
 
